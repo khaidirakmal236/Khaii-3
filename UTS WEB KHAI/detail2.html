@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>User Experience Design for Dashboard App</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 18px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+		
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="#contact">contact</a></li>
+			<li><a href="https://uindatokarama.ac.id/">my campus</a></li>
+			<li><a href="https://www.instagram.com/moh_khaidirakmal/" target="blank">instagram</a></li>
+			<li><a href="https://www.linkedin.com/in/khaidir-akmal-591013368/">linkedin</a></li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/jempol.jpg" class="full-width-image" alt="Dashboard App UX Design Project">
+			<h1 class="project-title">My pet<br>for Dashboard App</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="index.html">Home</a> / My pet's
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<h2>I have 3 cats</h2>
+					<div class="gallery">
+						<img width="100px" src="./img/marsedes melet.jpg" class="full-width-image" alt="roti">
+						<img src="./img/roti goreng.jpg" class="full-width-image" alt="bolong">
+						<img src="./img/bolong tepar.jpg" class="full-width-image" alt="bolong">
+						<img src="./img/roti grumpy.jpg" class="full-width-image" alt="marcedes">
+						
+						
+						
+				
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>My silly cat </h2>
+						<p>Proses penelitian mendalam meliputi:</p>
+						<ul>
+							<li>the black and white cat is Bolong, to me i always call it meng</li>
+							<li>The orange one is Roti, in indoneisa it means Bread</li>
+							<li>The one that sticking the tongue out is marsedes, just like that fancy car :3</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+	<footer id="contact">
+		<h2>Any Question?<br>
+			lets be Friend then!<br>khaidirakmal236@gmail.com</h2>
+			<p>designed & developed by Khaii:3 2025</p>
+			<footer>
+	</body>
+	</html>

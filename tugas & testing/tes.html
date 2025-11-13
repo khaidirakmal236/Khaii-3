@@ -1,0 +1,23 @@
+<style>
+    /* 1. Definisikan langkah-langkah animasi */
+    @keyframes gerak-bolak-balik {
+      0% { transform: translate(0, 0); background-color: purple; } /* Awal */
+      50% { transform: translate(200px, 0) rotate(180deg); background-color: orange; } /* Tengah */
+      100% { transform: translate(0, 0); background-color: purple; } /* Akhir, kembali ke awal */
+    }
+    
+    .kotak-animasi {
+      width: 50px;
+      height: 50px;
+      position: relative; /* Penting untuk gerakan bebas */
+      background-color: purple;
+      /* 2. Terapkan Animasi */
+      animation-name: gerak-bolak-balik;
+      animation-duration: 4s; /* Durasi 4 detik */
+      animation-iteration-count: infinite; /* Berulang tanpa batas */
+      animation-direction: alternate; /* Bolak-balik */
+      animation-timing-function: ease-in-out; 
+    }
+    </style>
+    
+    <div class="kotak-animasi"></div>

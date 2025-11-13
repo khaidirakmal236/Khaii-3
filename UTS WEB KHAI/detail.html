@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html>
+	<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Gallery</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 12000px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 18px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 70pt;
+			transform: translate(-50%, -50%);
+			color: rgb(255, 255, 255);
+			text-align: center;
+			text-shadow: 4px 4px 7px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+			color: #c44a4a;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+
+		.col-sm{
+
+			font-size: 17pt;
+		}
+
+		h2 {
+
+			font-size: 30pt;
+		}
+			
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="#contact">contact</a></li>
+			<li><a href="https://uindatokarama.ac.id/">my campus</a></li>
+			<li><a href="https://www.instagram.com/moh_khaidirakmal/" target="blank">instagram</a></li>
+			<li><a href="https://www.linkedin.com/in/khaidir-akmal-591013368/">linkedin</a></li>
+
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/Umi&kkrika.JPG" class="full-width-image" alt="Cosmetics Branding Project">
+			<br>
+			<br>
+			<br>
+			<h1 class="project-title">Photography</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="/UTS WEB KHAI/index.html">HOME</a> / My Gallery
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>My Gallery</h2>
+						<p>Ini beberapa gambar yang saya ambil menggunakan kamera saya, Sony A6000.</p>
+						<div class="gallery">
+							<img src="./img/DSC00264.JPG" alt="ezi lpm" >
+							<img src="./img/DSC00902 (1).JPG" alt="konsumsi amura sigi">
+							<img src="./img/DSC00899.JPG" alt="konsumsi amura sigi">
+							<img src="./img/DSC00105.JPG" alt="ita" >
+							<img src="./img/DSC00207.JPG" alt="akuh" >
+							<img src="./img/Umi&kkrika.JPG" alt="umi sama kk rika">
+							<img src="./img/swag.JPG" alt="swag bgt kak">
+							<img src="./img/qalamun.JPG" alt="qalamun fams">
+							<img src="./img/faiq.JPG" alt="faiq">
+							
+							
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Mau pakai jasaku untuk acaramu??!!</h2>
+						<p>The reason why i should take your moments :</p>
+						<ul>
+							<li>Hasil foto kece selalu ikut trend terbaru</li>
+							<li>Siap di Posting di media sosial kamu!!</li>
+							<li>Sesi foto yang fleksibel menyesuaikan dengan kebutuhan kamu</li>
+							<li>Mau foto wisuda, Intimate event, Bahkan cosplay Lohhhh</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>My Gear </h2>
+						<p>Peralatan yang saya pakai</p>
+						<ul>
+							<li>Camera Sony A6000</li>
+							<li>Lensa Sony 35mm f1.8</li>
+							<li>Flash Godox v860ii</li>
+							<li>Tripod mixio 170cm</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Gear Impian kuh :</h2>
+						<ul>
+							<li>Sony A7C mark ii</li>
+							<li>Lensa Sony 18-200mm & sony 70-200mm f1.8</li>
+							<li>Stabilizer DJI Ronin</li>
+							<li>Dji Osmo 3</li>
+							<li>Instax 360</li>
+							<li>Godox SL60II & diffuser </li>
+							<li>KENAPA MAHAL-MAHAL SEMUA ASTAGA, DARIMANA DUITNYA!!!</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+	<footer id="contact">
+		<h2>Any Question?<br>
+			lets be Friend then!<br>khaidirakmal236@gmail.com</h2>
+			<p>designed & developed by Khaii:3 2025</p>
+		</footer>
+	</body>
+	</html>

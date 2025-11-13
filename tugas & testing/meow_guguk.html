@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Float</title>
+    <style>
+        div {
+            display: inline-block;
+            width: 50%;
+        }
+
+        p {
+            font-size: 2em;
+        }
+
+        .cat {
+            float: right;
+            background-color: aquamarine;
+        }
+
+        .dog {
+            float: left;
+            background-color: coral;
+        }
+
+        img {
+            float: right;
+            width: 200px; /* Ukuran lebar yang sama untuk kedua foto */
+            height: 200px; /* Ukuran tinggi yang sama untuk kedua foto */
+            object-fit: cover;
+        }
+
+        footer {
+            /* clear: both; */
+            text-align: center;
+            background-color: blueviolet;
+        
+        }
+    </style>
+</head>
+<body>
+    <div class="cat">
+        <h3>Cat</h3>
+        <img src="https://awsimages.detik.net.id/community/media/visual/2023/05/10/ilustrasi-kucing-oren.jpeg?w=650" alt="cat in a box" />
+        <p class="first-paragraph">saya punya kucing namanya roti, dia kucing anggora/perisa oren berumur 1 tahun yang hobi tidur dan lari-lari tidak (INI BUKAN FOTONYA ROTI) </p>
+    </div>
+
+    <div class="dog">
+        <h3>Dog</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8sHJJyyWR4WeYd9ijsNtAKS0iH57JRZTvKA&s" alt="dogs in a box" />
+        <p class="second-paragraph">hewan berkaki empat, beberapa jenisnya yang saya tau seperti : golden retriever,bulldog,chihuahua,pom-pom.</p>
+    </div>
+    
+    <footer>Copyright. This is the footer</footer>
+</body>
+</html> 

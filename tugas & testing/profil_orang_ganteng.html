@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<!-- Deklarasi tipe dokumen HTML5 untuk memastikan kompatibilitas browser modern. -->
+<html lang="id">
+<!-- Elemen root utama. Atribut lang="id" untuk bahasa Indonesia, membantu aksesibilitas. -->
+
+<head>
+    <!-- Bagian kepala dokumen, berisi metadata yang tidak terlihat di halaman. -->
+    <meta charset="UTF-8">
+    <!-- Menentukan encoding karakter UTF-8 untuk mendukung aksara non-Latin seperti Indonesia. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta viewport untuk responsivitas dasar pada perangkat mobile. -->
+    <title>Profil Pribadi Saya</title>
+    <!-- Judul halaman yang muncul di tab browser, sesuai persyaratan tugas. -->
+    
+    <!-- Link Google Fonts untuk font modern (Roboto). -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Internal: Style untuk membuat tampilan seperti CV modern. */
+        
+        /* Reset dan Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; /* Memastikan padding tidak menambah lebar elemen. */
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif; /* Font modern, readable untuk CV. */
+            line-height: 1.6; /* Spacing antar baris untuk keterbacaan. */
+            color: #333; /* Warna teks utama (abu gelap). */
+            background-color: #f8f9fa; /* Background abu muda untuk nuansa modern. */
+            padding: 20px; /* Padding luar untuk whitespace. */
+        }
+        
+        /* Container Utama dengan Flexbox: Membagi layout menjadi sidebar (foto) dan main content. */
+        .container {
+            display: flex; /* Flexbox untuk layout dua kolom. */
+            max-width: 1200px; /* Lebar maksimal untuk desktop. */
+            margin: 0 auto; /* Center container. */
+            gap: 30px; /* Jarak antar kolom. */
+            background: white; /* Background putih untuk CV clean. */
+            border-radius: 100px; /* Sudut melengkung modern. */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Shadow ringan untuk depth. */
+            overflow: hidden; /* Hindari overflow pada border radius. */
+        }
+        
+        /* Sidebar untuk Foto Profil (Flex item kiri). */
+        .sidebar {
+            flex: 0 0 250px; /* Lebar tetap 250px, tidak shrink/grow. */
+            background: linear-gradient(135deg, #007BFF, #0056b3); /* Gradient biru modern. */
+            padding: 30px;
+            text-align: center; /* Center foto dan teks. */
+            color: white; /* Teks putih kontras. */
+        }
+        
+        /* Main Content (Flex item kanan). */
+        .main {
+            flex: 1; /* Ambil sisa ruang. */
+            padding: 30px; /* Padding dalam. */
+        }
+        
+        /* Heading Utama */
+        h1 {
+            font-size: 2.5em; /* Ukuran besar untuk judul CV. */
+            color: #007BFF; /* Aksen biru. */
+            margin-bottom: 10px;
+            text-align: center; /* Center untuk header. */
+        }
+        
+        h2, h3 {
+            color: #007BFF; /* Aksen biru untuk section heading. */
+            border-bottom: 2px solid #007BFF; /* Garis bawah untuk pemisah section. */
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        
+        /* Paragraf Identitas: Style clean dengan class. */
+        .identitas {
+            font-size: 1.1em; /* Sedikit lebih besar. */
+            margin-bottom: 10px; /* Jarak antar paragraf. */
+            text-align: justify; /* Justify untuk tampilan profesional. */
+        }
+        
+        /* Gambar Profil: Di sidebar, dengan style modern. */
+        .gambar {
+            border-radius: 70%; /* Lingkaran untuk foto profil modern. */
+            border: 10px solid white; /* Border putih. */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow untuk pop. */
+            width: 200px;
+            height: 200px;
+            object-fit: cover; /* Pastikan gambar fit tanpa distorsi. */
+        }
+        
+        /* Tabel Biodata: Clean, tanpa border tebal, seperti CV table. */
+        .tabel {
+            width: 100%; /* Full width. */
+            border-collapse: collapse; /* Hilangkan spasi sel. */
+            margin-bottom: 20px;
+            background: #fff; /* Putih. */
+            box-shadow: 0 2px 4px rgba(16, 4, 122, 0.795); /* Shadow ringan. */
+            border-radius: 25px;
+            overflow: hidden; /* Untuk radius. */
+        }
+        
+        .tabel th, .tabel td {
+            padding: 12px; /* Padding sel. */
+            text-align: left; /* Align kiri. */
+            border-bottom: 1px solid #ddd; /* Garis tipis. */
+        }
+        
+        .tabel th {
+            background-color: #007BFF; /* Header biru. */
+            color: white; /* Teks putih. */
+            font-weight: bold;
+        }
+        
+        .tabel tr:hover {
+            background-color: #f8f9fa; /* Hover effect untuk interaktivitas. */
+        }
+        
+        /* Daftar (ul/ol): Style bullet modern. */
+        .daftar {
+            margin-bottom: 15px; /* Jarak bawah. */
+        }
+        
+        .daftar li {
+            margin-bottom: 8px; /* Jarak antar item. */
+            padding-left: 20px; /* Indent untuk bullet. */
+            position: relative; /* Untuk custom bullet jika perlu. */
+        }
+        
+        .daftar ul li::before {
+            content: "•"; /* Bullet custom. */
+            color: #007BFF; /* Biru. */
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Form: Style modern seperti contact form di CV. */
+        .formulir {
+            background: #f8f9fa; /* Background abu muda. */
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        
+        .formulir label {
+            display: block; /* Block untuk layout vertikal. */
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #007BFF;
+        }
+        
+        .formulir input[type="text"],
+        .formulir input[type="email"],
+        .formulir input[type="radio"],
+        .formulir input[type="checkbox"] {
+            margin-right: 10px; /* Jarak kanan. */
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            transition: border-color 0.3s; /* Smooth transition. */
+        }
+        
+        .formulir input[type="text"],
+        .formulir input[type="email"] {
+            width: 100%; /* Full width. */
+            margin-bottom: 10px;
+        }
+        
+        .formulir input:focus {
+            border-color: #007BFF; /* Biru saat focus. */
+            outline: none;
+        }
+        
+        .formulir input[type="submit"] {
+            background-color: #007BFF; /* Biru tombol. */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer; /* Pointer mouse. */
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        
+        .formulir input[type="submit"]:hover {
+            background-color: #0056b3; /* Biru lebih gelap saat hover. */
+        }
+        
+        /* Responsif: Stack vertikal pada mobile (lebar < 768px). */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column; /* Stack vertikal. */
+                padding: 10px;
+            }
+            
+            .sidebar {
+                flex: none; /* Hilangkan flex fixed. */
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em; /* Kecilkan judul. */
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Bagian isi utama yang terlihat di browser. -->
+    
+    <!-- Container Flexbox Utama: Membungkus seluruh konten untuk layout CV. -->
+    <div class="container">
+        
+        <!-- Sidebar: Foto dan info singkat. -->
+        <aside class="sidebar">
+            <!-- Judul di sidebar untuk CV feel. -->
+            <h1>Profil Saya</h1>
+            <!-- Gambar profil: Ditempatkan di sidebar untuk desain modern. -->
+            <img src="DSC03652 (1).JPG" alt="Foto profil khai" class="gambar" >
+            <!-- Pindah dari body utama ke sini untuk layout. -->
+             <div class="tenor-gif-embed" data-postid="9214518677883911273" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/sigma-kot-gif-9214518677883911273">Sigma-kot GIF</a>from <a href="https://tenor.com/search/sigma-kot-gifs">Sigma-kot GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        </aside>
+        
+        <!-- Main Content: Semua elemen tugas di sini. -->
+        <main class="main">
+            
+            <!-- Paragraf identitas: Minimal 3 paragraf untuk nama, NIM, dan hobi. -->
+            <section>
+                <h2 class="judul-identitas" id="identitas-section" title="Informasi Identitas">Identitas Pribadi</h2>
+                <!-- Heading section untuk struktur CV. -->
+                <p id="nama" class="identitas" title="Nama lengkap saya">
+                    Konnichiwa :3, my name is Moh.Khaidir akmal.
+                </p>
+                <p id="nim" class="identitas" title="Nomor Induk Mahasiswa">
+                    NIM 246270012.
+                </p>
+                <p id="hobi" class="identitas" title="Beberapa hobi favorit">
+                    i like photography and design.
+                </p>
+            </section>
+            
+            <!-- Tabel biodata: Sederhana dengan 4 kolom informasi. -->
+            <section>
+                <h3 id="biodata-section" class="judul-tabel" title="Tabel informasi biodata">Biodata</h3>
+                <table class="tabel" id="tabel-biodata" title="Tabel informasi biodata">
+                    <thead>
+                        <tr>
+                            <th>Nama</th>
+                            <th>Tanggal Lahir</th>
+                            <th>Alamat</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Moh.Khaidir akmal</td>
+                            <td>02 Maret 2006</td>
+                            <td>Jl. kihajar, Biromaru</td>
+                            <td>khaidirakmal236@gmail.com</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            
+            <!-- Daftar hobi: Menggunakan <ul> dan <ol>. -->
+            <section>
+                <h3 id="daftar-hobi" class="judul-daftar" title="Daftar hobi favorit">Daftar Hobi dan Aktivitas Favorit</h3>
+                
+                <h4>Unordered List (Hobi Tanpa Urutan)</h4>
+                <ul class="daftar" id="ul-hobi" title="Hobi tanpa urutan">
+                    <li>photography</li>
+                    <li>Bermain game online</li>
+                    <li>Design</li>
+                </ul>
+                
+                <h4>Ordered List (Aktivitas dengan Prioritas)</h4>
+                <ol class="daftar" id="ol-aktivitas" title="Aktivitas favorit dengan urutan">
+                    <li>Prioritas 1: Belajar videografi</li>
+                    <li>Prioritas 2: baca buku</li>
+                    <li>Prioritas 3: beli gear baru</li>
+                </ol>
+            </section>
+            
+            <!-- Form sederhana: Untuk input nama, email, dll. -->
+            <section>
+                <h3 id="form-section" class="judul-form" title="Formulir kontak">Hubungi Saya</h3>
+                <form class="formulir" id="form-profil" title="Formulir kontak sederhana" action="#" method="get">
+                    
+                    <label for="nama-input">Nama:</label>
+                    <input type="text" id="nama-input" name="nama" placeholder="Masukkan nama Anda">
+                    
+                    <label for="email-input">Email:</label>
+                    <input type="email" id="email-input" name="email" placeholder="Masukkan email Anda">
+                    <!-- Ubah ke type="email" untuk validasi dasar browser. -->
+                    
+                    <label>Jenis Kelamin:</label>
+                    <input type="radio" id="laki" name="jenis_kelamin" value="Laki-laki">
+                    <label for="laki">Laki-laki</label>
+                    <input type="radio" id="perempuan" name="jenis_kelamin" value="Perempuan">
+                    <label for="perempuan">Perempuan</label>
+                    
+                    <label>Hobi:</label>
+                    <input type="checkbox" id="hobi1" name="hobi[]" value="Membaca">
+                    <label for="hobi1">Membaca</label>
+                    <input type="checkbox" id="hobi2" name="hobi[]" value="Bermain Game">
+                    <label for="hobi2">Bermain Game</label>
+                    <input type="checkbox" id="hobi3" name="hobi[]" value="Olahraga">
+                    <label for="hobi3">Olahraga</label>
+                    
+                    <input type="submit" value="Submit">
+                </form>
+            </section>
+            
+        </main>
+    </div>
+
+</body>
+<!-- Penutup body. -->
+
+</html>
+<!-- Penutup html. -->

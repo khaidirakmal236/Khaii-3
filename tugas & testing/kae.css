@@ -1,0 +1,82 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2Q0cnJ0OHAybWZxeGozMTBsZGtxMXNhaXRyM3gya205Z285czRnNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9Rjo1WLyS5LiOg1EdQ/giphy.gif") ;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+body,h1 {
+    text-align: center;
+}
+body h1:hover {
+    color: #d86b5a;
+}
+
+.container {
+    text-align: center;
+    text-decoration-color: black;
+    background-color: #ffffff8b;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 90%;
+    text-shadow: #333;
+   
+}
+
+img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 10px solid #667eea;
+    align-items: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin: 10px 0;
+    color: #333;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.link {
+    display: block;
+    margin: 10px 0;
+    padding: 15px;
+    background-color: #667eea;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.link:hover {
+    background-color: #d86b5a;
+}
+p {
+    color: rgb(0, 0, 0);
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration-line: overline;
+}
+h1 {
+
+    text-shadow: #333;
+    font-family: cursive;
+}
+
+h3 {
+    color: black;
+    opacity: 50%;
+
+}
